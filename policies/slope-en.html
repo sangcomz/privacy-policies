@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Slope Privacy Policy &amp; Terms of Use</title>
+  <style>
+    body { font: 16px/1.75 system-ui, -apple-system, sans-serif; color: #172336; background: #f7f9fc; margin: 0; }
+    main { max-width: 800px; margin: auto; padding: 40px 24px 80px; }
+    h1 { font-size: 2rem; line-height: 1.3; }
+    h2 { font-size: 1.2rem; margin-top: 32px; }
+    a { color: #0f766e; }
+    nav { margin-bottom: 24px; }
+    .meta { color: #536174; }
+    code { background: #e8eef6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+<main>
+  <nav><a href="slope.html">한국어</a></nav>
+  <h1>Slope Privacy Policy &amp; Terms of Use</h1>
+  <p class="meta">Effective Date: 2026-12-03 · Slope (<code>xyz.sangcomz.slope</code>)</p>
+
+  <section>
+    <h2>1. Scope &amp; Contact</h2>
+    <p>Slope is an identity-based compound habit tracker for Android and Wear OS developed by Seokwon Jeong (Sangcomz). This policy applies to the Slope Android app and its Wear OS companion app (<code>xyz.sangcomz.slope</code>). For privacy or support inquiries, contact <a href="mailto:hello.seokwon@gmail.com">hello.seokwon@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>Slope does not require account registration or cloud sign-in. All habit data you create is stored locally in your device's private app storage (Room SQLite and SharedPreferences):</p>
+    <ul>
+      <li>Identity names and fixed colors, habit cues, tiny actions, 2-minute minimum versions, and habit-stacking links</li>
+      <li>Daily completion logs, minimum-completion flags, short notes, and pause/freeze settings</li>
+      <li>Reminder schedules, home-widget transparency and theme preferences, and live wallpaper presets</li>
+    </ul>
+    <p>You may optionally export or import a versioned JSON backup file using Android's system file picker (Storage Access Framework). Backup files are stored solely in the location you choose.</p>
+  </section>
+
+  <section>
+    <h2>3. Wear OS Sync &amp; Local Notifications</h2>
+    <p>If you install the Slope Wear OS companion app on a paired watch, today's habit summary and completion toggles sync directly between your paired phone and watch via Google Play Services Wearable Data Layer API. Habit reminders are scheduled locally on your device without sending habit contents to external push servers.</p>
+  </section>
+
+  <section>
+    <h2>4. Analytics, Diagnostics &amp; More Apps</h2>
+    <p>Release builds use PostHog (US cloud endpoint <code>https://us.i.posthog.com</code>), Google Analytics for Firebase, and Firebase Crashlytics to monitor app stability and understand non-identifying feature usage (such as app open, habit created/completed counts and types, backup actions, and crash diagnostics).</p>
+    <p>User-written text—such as identity names, habit titles, cue text, and notes—is never sent to analytics or crash reports. PostHog automatic screen/deep-link capture, session replay, person profiles, and GeoIP lookups are disabled. Android Advertising ID (<code>AD_ID</code>) and AdServices permissions are removed, and ad personalization signals are denied. Debug builds disable all analytics and Crashlytics collection.</p>
+    <p>Selecting “More Apps” in Settings opens the developer's Google Play page. Slope contains no user accounts, ads, or in-app purchases.</p>
+  </section>
+
+  <section>
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><code>POST_NOTIFICATIONS</code> (optional): Requested only when you enable habit reminders or evening protection alerts.</li>
+      <li><code>RECEIVE_BOOT_COMPLETED</code>: Reschedules your local habit alarms after device restart.</li>
+      <li><code>INTERNET</code>: Used for non-identifying crash diagnostics/analytics in release builds and opening external links.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Retention &amp; Deletion</h2>
+    <p>Clearing app storage in Android Settings or uninstalling Slope permanently deletes all habits, logs, and settings stored on your device. Non-identifying diagnostic logs are retained according to each provider's retention policy.</p>
+  </section>
+
+  <section>
+    <h2>7. Terms of Use &amp; Updates</h2>
+    <p>Slope is provided “as is” for personal habit tracking and self-improvement and does not constitute medical or professional advice. We will update this page and its effective date if our practices change.</p>
+  </section>
+
+  <h2>Third-Party Privacy Policies</h2>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><a href="https://posthog.com/privacy">PostHog Privacy</a></li>
+    <li><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
+  </ul>
+  <p><a href="mailto:hello.seokwon@gmail.com">hello.seokwon@gmail.com</a></p>
+</main>
+</body>
+</html>

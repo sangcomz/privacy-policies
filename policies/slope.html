@@ -19,7 +19,7 @@
 <main>
   <nav><a href="slope-en.html">English</a></nav>
   <h1>Slope 개인정보처리방침 및 이용약관</h1>
-  <p class="meta">시행일 2026-12-03 · Slope (<code>xyz.sangcomz.slope</code>)</p>
+  <p class="meta">시행일 2026-12-05 · Slope (<code>xyz.sangcomz.slope</code>)</p>
 
   <section>
     <h2>1. 적용 범위와 문의</h2>
@@ -28,23 +28,24 @@
 
   <section>
     <h2>2. 기기에 저장하는 정보</h2>
-    <p>Slope는 회원가입이나 클라우드 계정을 요구하지 않으며, 사용자가 입력한 모든 습관 데이터는 사용자의 기기 내부 저장소(Room SQLite 및 SharedPreferences)에만 보관됩니다.</p>
+    <p>Slope는 회원가입이나 클라우드 계정을 요구하지 않으며, 사용자가 입력한 습관 데이터는 기기의 앱 전용 저장소(Room SQLite 및 SharedPreferences)에 보관합니다.</p>
     <ul>
       <li>사용자가 작성한 정체성 이름·고유 색상, 습관 신호·행동·2분 최소 버전·체이닝 연결 정보</li>
       <li>일자별 완료 기록, 최소 완료 여부, 한 줄 메모, 휴식(동결) 설정</li>
       <li>리마인더 시간, 홈 위젯 투명도·테마 설정, 라이브 배경화면 프리셋 설정</li>
     </ul>
-    <p>사용자가 원할 경우 설정 화면의 JSON 내보내기/복원 기능을 통해 Android 시스템 파일 선택기(SAF)로 직접 백업 파일을 저장하거나 복원할 수 있습니다. 백업 파일의 보관은 사용자가 선택한 저장 위치의 정책을 따릅니다.</p>
+    <p>사용자가 원할 경우 설정 화면의 JSON 내보내기/복원 기능을 통해 Android 시스템 파일 선택기(SAF)로 직접 백업 파일을 저장하거나 복원할 수 있습니다. 내보낸 파일은 사용자가 선택한 위치에 저장됩니다.</p>
+    <p>Android 백업이 켜져 있으면 습관 데이터베이스와 일부 설정이 Google 계정의 Android 자동 백업에 포함되거나 새 기기를 설정할 때 전송될 수 있습니다. 이 사본은 사용자의 Android 백업 설정에 따라 관리됩니다.</p>
   </section>
 
   <section>
     <h2>3. Wear OS 연동 및 알림</h2>
-    <p>사용자가 Wear OS 스마트워치에 Slope 동반 앱을 설치한 경우, Google Play Services Wearable Data Layer API를 통해 페어링된 휴대폰과 워치 간에 오늘의 습관 목록과 완료 상태를 로컬로 동기화합니다. 리마인더 알림은 기기 내부 알람 스케줄러로 동작하며 외부 푸시 서버로 습관 내용을 전송하지 않습니다.</p>
+    <p>페어링된 Wear OS 워치에 Slope 동반 앱을 설치하면 Google Play 서비스의 Wearable Data Layer를 통해 정체성 표시 이름, 습관 행동 문구, 완료 상태 등 오늘의 습관 요약을 동기화합니다. Bluetooth 연결을 사용할 수 있으면 암호화된 Bluetooth 채널을 사용하고, 연결할 수 없으면 종단 간 암호화를 적용해 Google 서버를 경유할 수 있습니다. 리마인더 알림은 기기 내부 알람 스케줄러로 동작하며 외부 푸시 서버로 습관 내용을 전송하지 않습니다.</p>
   </section>
 
   <section>
     <h2>4. 이용 분석, 오류 보고와 다른 앱 보기</h2>
-    <p>릴리즈 버전은 앱 안정성 개선과 기본 기능 사용 통계 파악을 위해 PostHog(미국 클라우드 엔드포인트 <code>https://us.i.posthog.com</code>), Google Analytics for Firebase, Firebase Crashlytics를 사용합니다. 앱 실행, 습관 생성/완료 여부(유형·체이닝 여부 등 비식별 속성), 백업 실행, 화면 이동 등 비식별 이벤트와 비정상 종료 진단 정보만을 처리합니다.</p>
+    <p>릴리즈 버전은 앱 안정성 개선과 기본 기능 사용 통계 파악을 위해 PostHog(미국 클라우드 엔드포인트 <code>https://us.i.posthog.com</code>), Google Analytics for Firebase, Firebase Crashlytics를 사용합니다. 앱 실행, 습관 생성/완료 여부(유형·체이닝 여부 등 비식별 속성), 백업 실행, 화면 이동 등 분석 이벤트와 비정상 종료 진단 정보를 처리합니다. 이 과정에서 설치 식별자와 기기 진단 정보가 처리될 수 있고, Google Analytics for Firebase는 IP 주소에서 대략적인 위치를 추정할 수 있습니다. 앱 설정을 가져오기 위해 Firebase Remote Config를 사용합니다.</p>
     <p>사용자가 직접 입력한 정체성 이름, 습관 제목, 신호 문구, 한 줄 메모 등 개인 텍스트 콘텐츠는 분석 이벤트나 충돌 보고에 포함하지 않습니다. PostHog 자동 화면/딥링크 캡처, 세션 리플레이, 개인 프로필 생성 및 GeoIP 조회를 비활성화하며, Android 광고 ID(<code>AD_ID</code>) 및 AdServices 광고 ID 권한을 제거하고 광고 개인화 신호를 끕니다. 개발·디버그 빌드에서는 모든 분석 및 Crashlytics 수집을 비활성화합니다.</p>
     <p>설정 화면에서 ‘다른 앱 보기’를 선택하면 Google Play의 개발자 앱 목록으로 이동합니다. 계정 생성, 광고, 인앱 결제 및 유료 기능은 없습니다.</p>
   </section>
@@ -60,7 +61,7 @@
 
   <section>
     <h2>6. 보관과 삭제</h2>
-    <p>Android 설정에서 Slope의 저장 공간을 삭제하거나 앱을 제거하면 기기에 저장된 모든 습관, 기록, 설정이 즉시 삭제됩니다. 이미 전송된 비식별 분석·진단 로그는 각 서비스의 보관 정책에 따라 관리되며 관련 문의는 이메일로 요청하실 수 있습니다.</p>
+    <p>Android 설정에서 Slope의 저장 공간을 삭제하거나 앱을 제거하면 기기에 저장된 모든 습관, 기록, 설정이 즉시 삭제됩니다. 기존 Android 백업과 내보낸 파일은 Android 백업 설정 또는 사용자가 선택한 저장 위치에서 별도로 관리합니다. 이미 전송된 분석·진단 로그는 각 서비스의 보관 정책을 따르며 관련 문의는 이메일로 할 수 있습니다.</p>
   </section>
 
   <section>
